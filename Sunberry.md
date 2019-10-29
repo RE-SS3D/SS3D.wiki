@@ -1,1 +1,0 @@
-Sunberry is RE:SS3D's big **cutie pie**.
