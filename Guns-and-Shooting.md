@@ -24,3 +24,4 @@ Additionally, whilst guns will be shot in the same way, bullets can apply differ
 - The hit/miss system could be implemented by applying a variable amount of degrees offset to the initial intended bullet direction. This automatically means smaller body parts are harder to hit in a very natural way.
 
 # Comments
+This whole page should be given the comment/suggestion status, as it have not been agreed upon by the community.
