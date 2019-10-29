@@ -20,8 +20,7 @@ Additionally, whilst guns will be shot in the same way, bullets can apply differ
 
 # Unresolved Questions
 
-- poopoo
 - Bullets could be either ray-traced or projectiles. Ray-traced is simpler and safer from a networking perspective. Either should be visible when or after firing the bullet.
 - The hit/miss system could be implemented by applying a variable amount of degrees offset to the initial intended bullet direction. This automatically means smaller body parts are harder to hit in a very natural way.
 
-
+# Comments
