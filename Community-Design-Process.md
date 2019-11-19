@@ -11,6 +11,8 @@ Implementation starts with designed features placed into a 'future backlog', ord
 
 To see what this looks like, look at our GitHub project board: There are 8 columns that represent each of these stages.
 
+## Example of the Project Board
+
 | Feature Ideas | In Design | Design Review | Future Backlog | Current Backlog | In Impl. | Impl. Review | Done |
 | ------------- | --------- | ------------- | -------------- | --------------- | -------- | ------------ | ---- |
 | Multiple levels | Combat (assigned to Milly) | Gravity (assigned to Dhyr, in-vote) | Health | Inventory 2 - Clothing & Pockets | Limb Severing (assigned to Connie) | Airlock Opening (impl. by maxyo, review assigned to Eiko) | Inventory 1 - holding object |
