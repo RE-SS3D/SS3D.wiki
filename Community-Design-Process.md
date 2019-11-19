@@ -5,7 +5,7 @@ The community design process explains how features are created, developed, and i
 
 # Feature Development
 
-Feature development has two stages: design, and implementation. We start with feature ideas, which have few details and are prioritised based on community desire. Someone will take this idea, design it with community involvement, and write up a page about it on this wiki. This 'proposal' is then opened for community submission from anyone, and ultimately voting to accept it, at which point the design is finished.
+Feature development has two stages: design, and implementation. We start with feature ideas, which have few details and are prioritised based on community desire. A developer will take this idea, design it with community involvement, and write up a page about it on this wiki. This 'proposal' is then opened for community submission from anyone, and ultimately voting to accept it, at which point the design is finished.
 
 Implementation starts with designed features placed into a 'future backlog', ordered in terms of priority. A feature ready to be worked on is split up into a series of implementable tasks placed into the 'current backlog'. Anyone can take a task in the 'active backlog' and start working on it [using the normal GitHub PR process](https://gist.github.com/Chaser324/ce0505fbed06b947d962). Tasks are then reviewed by a Developer and merged into the project.
 
@@ -30,24 +30,15 @@ There are only two roles that matter in SS3D:
 
 ## Community Members
 
-Everyone is a community member, and all community members can give their opinion on proposed features, vote on proposed features, request to design features or implement tasks, request new features.
+Everyone is a community member, and all community members can give their opinion on proposed features, vote on proposed features, request to implement tasks, and request new features.
 
 ## Developers
 
-Developers are proven contributors to the project that are trusted with maintaining the project quality. Any developer can review Pull Requests, and assign users (including themselves) to write up designs or implement tasks.
+Developers are proven contributors to the project that are trusted with maintaining the project quality. Any developer can review Pull Requests, write up designs, and assign users (including themselves) to implement tasks.
 
 Whilst ultimately it is up to Developers whether or not to assign someone to write up a design or implement a task, they need a good reason NOT to assign you if you ask them directly.
 
 # How to Contribute (A step by step guide)
-
-To create and/or work on a design:
-
-1. (if feature idea not listed,) petition community and developers to add your feature idea, with enough support it gets added
-2. Ask a developer to assign you to writing up the feature (they should say yes unless they have a *very* good reason not to).
-3. Write up a [Feature Proposal] page on the GitHub wiki.
-4. Notify a developer that you have finished the proposal, they will open it for community discussion and then a vote.
-5. If the submission is rejected, don't worry! Changes to the proposal will be requested, the proposal will be placed back into 'in design' and then the proposal can be re-submitted for community discussion
-6. Once the submission is accepted, congrats! Your design will be placed into the backlog, and eventually split up into tasks to implement.
 
 To implement a created design:
 
