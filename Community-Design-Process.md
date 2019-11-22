@@ -43,6 +43,7 @@ Whilst ultimately it is up to Developers whether or not to assign someone to wri
 To implement a created design:
 
 1. Look for a task in the 'Current Backlog', and request a developer assign you to it they should say yes unless they have a *very* good reason not to)
+   * You can ask a developer to recommend you a task if you can't decide on one to do
 2. Work on the task in your own fork <https://gist.github.com/Chaser324/ce0505fbed06b947d962>
 3. Submit a PR for the task, which will be reviewed by the developers
 4. Work on any changes requested by the developer/s reviewing your task
