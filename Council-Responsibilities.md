@@ -5,9 +5,13 @@ There are 3 distinct areas of responsibility: designing, implementation, and man
 ## Preface - Terms
 
 Repositories - Place where code & models are stored (e.g. GitHub)
+
 Task - A piece of implementation work (i.e. coding a piece of a feature or making a model)
+
 Design and Implementation boards - the two GitHub project boards (+ the model trello list)
+
 Wiki - Where all documents are put. Not quite sure exactly where that is right now.
+
 Chat - The official place where communication takes place, in our case the Discord server.
 
 ## Responsibility - Designing
