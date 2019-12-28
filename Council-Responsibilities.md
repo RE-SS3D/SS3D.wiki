@@ -48,6 +48,7 @@ Unlike designing, this responsibility is more individual - collective agreement 
 
 ### Processes
 
+* Team members (somewhat collectively) take designed features and turn them into tasks in the backlog
 * Team members (somewhat collectively) prioritise tasks in the 'backlog' and 'available' columns
   * Available tasks are ones people can work on, backlog need to be done but aren't meant to be worked on yet.
 * Team members decide when to move the (top prioritised) tasks from 'backlog' to 'available'.
@@ -63,7 +64,7 @@ Tasks that fail their review go back to being in-progress, tasks that pass their
 be immediately be placed in their respective repository.
 With GitHub, a lot of the above steps can be automated (e.g. accepted reviews being placed in the Done column).
 
-Team membes have permission to read and modify the boards and repositories.
+Team members have permission to read and modify the boards and repositories.
 The public has permission to read the board and repositories, and request to be assigned tasks.
 
 ## Responsibility - Management
