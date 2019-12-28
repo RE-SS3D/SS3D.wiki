@@ -67,8 +67,9 @@ in progress (and who is assigned to them), being reviewed, and what tasks are co
 Tasks that fail their review go back to being in-progress, tasks that pass their review should
 be immediately be placed in their respective repository.
 With GitHub, a lot of the above steps can be automated (e.g. accepted reviews being placed in the Done column).
+Additionally GitHub can require PRs for tasks before merging.
 
-Team members have permission to read and modify the boards and repositories.
+Team members have permission to read and modify the boards and repositories, .
 The public has permission to read the board and repositories, and request to be assigned tasks.
 
 ## Responsibility - Management
