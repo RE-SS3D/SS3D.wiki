@@ -74,4 +74,4 @@ that are generally agreed on.
 
 * When choosing to promote someone, enough time must be given for team members to voice opinions
 * Same goes for demoting
-* There could be automatic demotion for inactive members, e.g. 2 months of no development and/or 2 weeks of inactivity in chat.
+* There could be automatic demotion for inactive members, e.g. 2 months of no development and/or 1 month of inactivity in chat. If they start contributing again they could be promoted again (i.e. its a demotion without prejudice)
