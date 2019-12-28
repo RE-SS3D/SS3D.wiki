@@ -49,9 +49,9 @@ Unlike designing, this responsibility is more individual - collective agreement 
 ### Processes
 
 * Team members (somewhat collectively) prioritise tasks in the 'backlog' and 'available' columns
-    * Available tasks are ones people can work on, backlog need to be done but aren't meant to be worked on yet.
+  * Available tasks are ones people can work on, backlog need to be done but aren't meant to be worked on yet.
 * Team members decide when to move the (top prioritised) tasks from 'backlog' to 'available'.
-    * Tasks could be moved to ensure the available column has X amount of work in it.
+  * Tasks could be moved to ensure the available column has X amount of work in it.
 * Any team member can assign an available task to *anyone*, and move the task to in-progress
 * Any team member can review a task that has been completed.
 
