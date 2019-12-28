@@ -69,8 +69,8 @@ be immediately be placed in their respective repository.
 With GitHub, a lot of the above steps can be automated (e.g. accepted reviews being placed in the Done column).
 Additionally GitHub can require PRs for tasks before merging.
 
-Team members have permission to read and modify the boards and repositories, .
-The public has permission to read the board and repositories, and request to be assigned tasks.
+Team members have permission to modify the boards, and review (and merge) PRs to the repositories, as well as all public permissions.
+The public has permission to read the board and repositories, request to be assigned tasks, and submit PRs (for tasks they are assigned to).
 
 ## Responsibility - Management
 
