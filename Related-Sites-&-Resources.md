@@ -45,6 +45,13 @@ formatting.
 Anyone can read the OneDrive, and there are plans to ensure that asset contributors can easily submit their assets too.
 Council members can write to the OneDrive, and Probably Not owns and administrates it.
 
+## Discord
+
+[Our discord](https://discord.gg/94HwaZW) is the official method of communication about development on the project.
+We use it for communicating what we're working on, helping people with their contributions, and answering questions.
+
+Each council member moderates the discord, and it is owned by Sunberry.
+
 ## (Unofficial (Official)) Reddit
 
 For posting memes and other stuff. Currently administrated by UNKNOWN.
