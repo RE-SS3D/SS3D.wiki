@@ -7,18 +7,12 @@ These are all of the places that are administrated as part of RESS3D.
 The GitHub contains the contents for our website [hosted via GitHub pages](https://github.com/RE-SS3D/Website),
 administrated by:
 
-- I
-- Don't
-- Know
+- Sunberry
+- Dhyr
+- Onebi
 
 Under the same organisation is [our repository](https://github.com/RE-SS3D/SS3D), which also contains the [wiki](https://github.com/RE-SS3D/SS3D/wiki),
 and two of our boards: the [design board](https://github.com/RE-SS3D/SS3D/projects/3) and the [implementation board](https://github.com/RE-SS3D/SS3D/projects/2).
-
-Repository Administrators:
-
-- I
-- Don't
-- Know
 
 In addition members of the council are able to review and merge pull requests, and manage the two boards.
 
@@ -36,7 +30,9 @@ The trello team consists of all of the members of the council. In addition, Eiko
 
 See above about GitHub, on which the site is hosted.
 
-## Onedrive
+The domain name is owned by Grimmy (Judge Honkette).
+
+## OneDrive
 
 OneDrive is used as a dropbox for submitted models and other assets, which are then cleaned and prepared for use.
 In addition the council uses the onedrive for writing up features currently in design, as it allows for neat things like commenting and
@@ -54,4 +50,4 @@ Each council member moderates the discord, and it is owned by Sunberry.
 
 ## (Unofficial (Official)) Reddit
 
-For posting memes and other stuff. Currently administrated by UNKNOWN.
+For posting memes and other stuff. Currently owned by Grimmy, and moderated by various council members.
