@@ -20,7 +20,7 @@ In addition members of the council are able to review and merge pull requests, a
 
 Trello contains all of our other boards, under a [trello team](https://trello.com/ss3d2). The main ones are:
 
-- [The model list](https://trello.com/b/z0H4ci3u/ss3d-model-list-mkiv), tracking our progress on models and model submissions
+- [The model list](https://trello.com/b/ZVcDitv0/ss3d-model-list), tracking our progress on models and model submissions
 - [Our management board](https://trello.com/b/8Tk0ohU9/ss3d-management), where the council/administrators track any tasks that need to be done (e.g. the monthly devblog)
 - Other random boards that aren't really used right now
 
