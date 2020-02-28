@@ -1,53 +1,58 @@
 # Related Sites
 
-These are all of the places that are administrated as part of RESS3D.
+These are all of the places that are administrated as part of RE:SS3D.
 
-## This GitHub
+## GitHub
 
-The GitHub contains the contents for our website [hosted via GitHub pages](https://github.com/RE-SS3D/Website),
-administrated by:
+This GitHub organization currently hosts 3 repositories:
+- [SS3D](https://github.com/RE-SS3D/SS3D) is our main repo which is the repo for the game itself as well as the implementation board (for technical tasks) and this wiki.
+- [CentCom](https://github.com/RE-SS3D/CentCom) is the repo for our central communications server, which manages user registration, authentication, and character storage, similar to what Byond is to SS13.
+- [Website](https://github.com/RE-SS3D/Website) is what it sounds like, it's the repo for our website, which hosts our monthly devblog as well as various information and contribution guides.
 
-- Sunberry
-- Dhyr
+Current owners:
 - Onebi
+- CosmicCoincidence
+- Nonanon
 
-Under the same organisation is [our repository](https://github.com/RE-SS3D/SS3D), which also contains the [wiki](https://github.com/RE-SS3D/SS3D/wiki),
-and two of our boards: the [design board](https://github.com/RE-SS3D/SS3D/projects/3) and the [implementation board](https://github.com/RE-SS3D/SS3D/projects/2).
-
-In addition members of the council are able to review and merge pull requests, and manage the two boards.
+Other current members:
+- Dyhr
+- Sunberry
+- Em3rgency
+- Probably Not
+- Goao
+- Grimmie
 
 ## Trello
 
-Trello contains all of our other boards, under a [trello team](https://trello.com/ss3d2). The main ones are:
+[Trello](https://trello.com/ress3d) contains all of our other boards. The main ones are:
 
-- [The model list](https://trello.com/b/ZVcDitv0/ss3d-model-list), tracking our progress on models and model submissions
-- [Our management board](https://trello.com/b/8Tk0ohU9/ss3d-management), where the council/administrators track any tasks that need to be done (e.g. the monthly devblog)
-- Other random boards that aren't really used right now
+- [SS3D Models Board](https://trello.com/b/ZVcDitv0/ss3d-model-list) - tracks the progress of model submissions
+- [SS3D Management Board](https://trello.com/b/8Tk0ohU9/ss3d-management) - where the council tracks management related task
+- Other asset and random boards that aren't really used right now
 
-The trello team consists of all of the members of the council. In addition, Eiko, Sunberry, and Nonanon have administrative powers on the trello team.
+The Trello team consists of all of the members of the council. In addition, some more trusted contributed have write access on some boards (e.g. Konstantin3001 has access to the 2D board).
 
 ## The Website
 
-See above about GitHub, on which the site is hosted.
+See the above #GitHub section.
 
-The domain name is owned by Grimmy (Judge Honkette).
+The domain name is currently owned and paid for by Grimmie (Judge Honkette).
 
 ## OneDrive
 
-OneDrive is used as a dropbox for submitted models and other assets, which are then cleaned and prepared for use.
-In addition the council uses the onedrive for writing up features currently in design, as it allows for neat things like commenting and
-formatting.
+OneDrive is used as a dropbox for submitted assets, which are then reviewed and prepared for use.
+In addition, the council uses the OneDrive for hosting other things like artwork and documents.
 
-Anyone can read the OneDrive, and there are plans to ensure that asset contributors can easily submit their assets too.
-Council members can write to the OneDrive, and Probably Not owns and administrates it.
+Currently, although the OneDrive is publically viewable, we have not posted a link publically for a couple of reasons but intend to do so in the future. There are plans to ensure that asset contributors can easily submit their assets to OneDrive or move the process to GitHub.
+Council members can write to the OneDrive, which Probably Not owns and administrates.
 
 ## Discord
 
-[Our discord](https://discord.gg/94HwaZW) is the official method of communication about development on the project.
-We use it for communicating what we're working on, helping people with their contributions, and answering questions.
+[Our Discord server](https://discord.gg/94HwaZW) is the official method of communication for the RE:SS3D community and devs.
+This includes posting WIP content for criticism and discussion game designs. There are also many people willing to help in various genres of game development.
 
-Each council member moderates the discord, and it is owned by Sunberry.
+Council members moderate the Discord, which is currently owned by Sunberry.
 
 ## (Unofficial (Official)) Reddit
 
-For posting memes and other stuff. Currently owned by Grimmy, and moderated by various council members.
+For posting memes and other stuff. Currently owned by Grimmie, and moderated by various council members.
