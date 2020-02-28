@@ -34,6 +34,8 @@ The Trello team consists of all of the members of the council. In addition, some
 
 ## The Website
 
+https://ss3d.space/
+
 See the above #GitHub section.
 
 The domain name is currently owned and paid for by Grimmie (Judge Honkette).
@@ -55,4 +57,4 @@ Council members moderate the Discord, which is currently owned by Sunberry.
 
 ## (Unofficial (Official)) Reddit
 
-For posting memes and other stuff. Currently owned by Grimmie, and moderated by various council members.
+[Reddit](https://www.reddit.com/r/RESS3D/) or posting memes and other art or WIP stuff. Currently owned by Grimmie, and moderated by various council members.
