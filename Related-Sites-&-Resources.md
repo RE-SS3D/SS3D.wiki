@@ -4,7 +4,7 @@ These are all of the places that are administrated as part of RE:SS3D.
 
 ## GitHub
 
-This GitHub organization currently hosts 3 repositories:
+[This GitHub organization](https://github.com/RE-SS3D/SS3D) currently hosts 3 repositories:
 - [SS3D](https://github.com/RE-SS3D/SS3D) is our main repo which is the repo for the game itself as well as the implementation board (for technical tasks) and this wiki.
 - [CentCom](https://github.com/RE-SS3D/CentCom) is the repo for our central communications server, which manages user registration, authentication, and character storage, similar to what Byond is to SS13.
 - [Website](https://github.com/RE-SS3D/Website) is what it sounds like, it's the repo for our website, which hosts our monthly devblog as well as various information and contribution guides.
