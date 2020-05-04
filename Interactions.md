@@ -14,6 +14,7 @@ Incomplete:
 
 * Show all interactions in an area
 * Make the interaction list look nice
+* Prioritise the interactions based on some pre-determined order
 
 # Developer Guide
 
@@ -40,5 +41,7 @@ Note: If the interaction relies on always being attached to the instigator of an
 ## Inner Workings & Notes
 
 The InteractionHandler is what actually performs all of the logic. When the player clicks or right clicks, the InteractionHandler determines the player's Tool (what's in their active hand), and the Target (what the player is clicking on). The InteractionHandler then takes every interaction it can find attached to the player, the Tool, or the Target. On each it then runs CanInteract, filters out all the interactions that return `false`. If the player right clicked, it shows all of these in a list and lets the player choose. If the player left clicked, it chooses the first one. The chosen interaction is then sent to the server (actually we tell the server the index of the interaction for now), the server double checks that it CanInteract (for security purposes), then runs it.
+
+Currently there is no in-depth prioritising of interactions to find which one is the 'most relevant' and which is 'least relevant'. Instead, we just order the interactions in order of: being on the target, being on the tool, then being on the player.
 
 Continuous Interactions effectively work the same way, except every frame the interaction's appropriate method will be called and once the player releases the click, the EndInteraction method is called.
