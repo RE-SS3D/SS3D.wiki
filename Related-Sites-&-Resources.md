@@ -6,8 +6,8 @@ These are all of the places that are administrated as part of RE:SS3D.
 
 [This GitHub organization](https://github.com/RE-SS3D/SS3D) currently hosts 3 repositories:
 - [SS3D](https://github.com/RE-SS3D/SS3D) is our main repo which is the repo for the game itself as well as the implementation board (for technical tasks) and this wiki.
-- [CentCom](https://github.com/RE-SS3D/CentCom) is the repo for our central communications server, which manages user registration, authentication, and character storage, similar to what Byond is to SS13.
-- [Website](https://github.com/RE-SS3D/Website) is what it sounds like, it's the repo for our website, which hosts our monthly devblog as well as various information and contribution guides.
+- [CentCom](https://github.com/RE-SS3D/SS3D-CentCom) is the repo for our central communications server, which manages user registration, authentication, and character storage, similar to what Byond is to SS13.
+- [Website](https://github.com/RE-SS3D/SS3D-Website) is what it sounds like, it's the repo for our website, which hosts our monthly devblog as well as various information and contribution guides.
 
 Current owners:
 - Onebi
@@ -15,12 +15,10 @@ Current owners:
 - Nonanon
 
 Other current members:
-- Dyhr
-- Sunberry
-- Em3rgency
 - Probably Not
 - Goao
-- Grimmie
+- Seteron
+-Alainx277
 
 ## Trello
 
@@ -40,13 +38,13 @@ See the above #GitHub section.
 
 The domain name is currently owned and paid for by Grimmie (Judge Honkette).
 
-## OneDrive
+## GoogleDrive
 
-OneDrive is used as a dropbox for submitted assets, which are then reviewed and prepared for use.
+GoogleDrive is used as a dropbox for submitted assets, which are then reviewed and prepared for use.
 In addition, the council uses the OneDrive for hosting other things like artwork and documents.
 
-Currently, although the OneDrive is publically viewable, we have not posted a link publically for a couple of reasons but intend to do so in the future. There are plans to ensure that asset contributors can easily submit their assets to OneDrive or move the process to GitHub.
-Council members can write to the OneDrive, which Probably Not owns and administrates.
+Currently, although the GoogleDrive is publically viewable, we have not posted a link publically for a couple of reasons but intend to do so in the future. There are plans to ensure that asset contributors can easily submit their assets to GoogleDrive or move the process to GitHub.
+Council members can write to the GoogleDrive.
 
 ## Discord
 
