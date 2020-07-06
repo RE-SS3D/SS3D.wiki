@@ -36,6 +36,10 @@ You will have to implement GenerateInteractions in your class. There you can ret
 
 If you are creating an interaction which is only needed for a single kind of object, consider using a simple interaction. You can create it and assign callbacks which you can directly implement in your attached script.
 
-## Creating a new tool
+## Adding functionality to an item
 
-A tool will have an item script attached, so it can be picked up. You need to create a new script which extends the Item class. You then override CreateInteractions, where you can add new interactions. Remember to call the base method!
+The item component is the source of the interaction. To add more interactions, you can add a component which implements IInteractionSourceExtension.
+
+## Help! I'm stuck
+
+Send me (Alainx277) a message on the discord, I'd be glad to help
