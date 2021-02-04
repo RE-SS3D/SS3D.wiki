@@ -10,15 +10,14 @@ These are all of the places that are administrated as part of RE:SS3D.
 - [Website](https://github.com/RE-SS3D/SS3D-Website) is what it sounds like, it's the repo for our website, which hosts our monthly devblog as well as various information and contribution guides.
 
 Current owners:
-- Onebi
 - CosmicCoincidence
-- Nonanon
+- John
+- Probably Not
 
 Other current members:
-- Probably Not
-- Goao
+- BroodjeKipcorn
 - Seteron
--Alainx277
+- Alainx277
 
 ## Trello
 
@@ -56,3 +55,12 @@ Council members moderate the Discord, which is currently owned by Sunberry.
 ## (Unofficial (Official)) Reddit
 
 [Reddit](https://www.reddit.com/r/RESS3D/) or posting memes and other art or WIP stuff. Currently owned by Grimmie, and moderated by various council members.
+
+## Donation Links
+
+Patreon: https://www.patreon.com/ss3d
+
+Subscribestar: https://www.subscribestar.com/space-station-3d
+
+Crypto Address: SpaceStation3D.crypto
+The above crypto address accepts BTC, ETH, LTC, XRP, ZIL, BCH, BNB, TRX, ZEC, DASH, & DOGE. Other currencies can be added later at request.
