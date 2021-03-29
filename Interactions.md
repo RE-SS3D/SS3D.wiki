@@ -42,4 +42,4 @@ The item component is the source of the interaction. To add more interactions, y
 
 ## Help! I'm stuck
 
-Send me (Alainx277) a message on the discord, I'd be glad to help
+Send Alainx277 or John a message on the discord, we'd be glad to help
