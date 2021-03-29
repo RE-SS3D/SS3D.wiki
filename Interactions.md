@@ -13,7 +13,7 @@ Sources are structured like a tree. A source can have a parent and you can trave
 
 The target is on what the interaction is performed, essentially what the player clicks. It can be anything from another player to a floor tile. There can be multiple targets per game object.
 
-Interactions are created whenever the player wants to interact. This can happen in both the source and targets. They are essentially the results of interacting and modify the world. These interactions are always run on the server (there are also client interactions to show client only things).
+Interactions are created whenever the player wants to interact. This can happen in both the source and targets. They are essentially the results of interacting and modify the world. These interactions are **always run on the server** but there are also client interactions to show client only things.
 
 # Developer Guide
 
