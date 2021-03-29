@@ -1,4 +1,4 @@
-# Council Member Responsibilities
+# CentCom Member Responsibilities
 
 There are 3 distinct areas of responsibility: designing, implementation, and management.
 
@@ -10,7 +10,7 @@ Task - A piece of implementation work (i.e. coding a piece of a feature or makin
 
 Boards - the primary board is the GitHub implementation board, though we have other boards on Trello for asset todo tasks as well as a management board.
 
-Wiki - Where all documents are put. Not quite sure exactly where that is right now. :/
+Wiki - Repository's Wiki
 
 Chat - The official place where communication takes place, in our case the Discord server.
 
