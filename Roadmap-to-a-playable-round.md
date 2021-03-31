@@ -1,6 +1,6 @@
 This is a temporary page as a guide for our plans to progress to a working game loop.
 
-Roadmap to a playable round of SS3D
+Roadmap to a playable round of SS3D (Traitor Gamemode)
 *(bounty prices and priorities may change)*
 
 **Step 1 [Redesign]** v0.3.96
