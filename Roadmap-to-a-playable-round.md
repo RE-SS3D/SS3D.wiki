@@ -33,3 +33,4 @@ Roadmap to a playable round of SS3D
 - Add inital traitor antag (along with content for them to use & goals to complete)
 - New server hub
 - Add admin functions for in-game moderation
+- Rework map
