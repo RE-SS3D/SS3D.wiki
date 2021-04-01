@@ -41,26 +41,36 @@ Each tile or pipe can have 5 different states:
 ![](https://lucid.app/publicSegments/view/7c78da1c-be7c-4b9a-8c68-c6043b96532d/image.png)
  
 ### Classes
-**AtmosManager**	Core of the atmospherics system. Initializes tiles and pumps and makes sure that all know their respective neighbors. Runs the atmos loop on all tiles, pipes and machinery based a tick rate. Currently handles the visualization of gizmos as well.
+**AtmosManager**
+	Core of the atmospherics system. Initializes tiles and pumps and makes sure that all know their respective neighbors. Runs the atmos loop on all tiles, pipes and machinery based a tick rate. Currently handles the visualization of gizmos as well.
 
-**Gas** Contains all atmospherics related constants (e.g. mixture rate, thermal epsilon, flux drag).
+**Gas**
+ Contains all atmospherics related constants (e.g. mixture rate, thermal epsilon, flux drag).
 
-**AtmosObject** Main class for tile-based atmos calculations where the gas simulation loop is performed. Every tile has an instance of this call. Each AtmosObject instance has one AtmosContainer for storage of gas. Ran by the AtmosManager every atmos tick.
+**AtmosObject**
+ Main class for tile-based atmos calculations where the gas simulation loop is performed. Every tile has an instance of this call. Each AtmosObject instance has one AtmosContainer for storage of gas. Ran by the AtmosManager every atmos tick.
 
-**PipeObject**	Identical to AtmosObject, but instead is used for pipes. Pipes function identical as tiles but have a significantly smaller volume of gas storage and can break at excessive pressures. Ran by the AtmosManager every atmos tick.
+**PipeObject**
+	Identical to AtmosObject, but instead is used for pipes. Pipes function identical as tiles but have a significantly smaller volume of gas storage and can break at excessive pressures. Ran by the AtmosManager every atmos tick.
 
-**PipeGeneric**	Abstract class for pipes and atmos machinery. All share common functions such as setting connected pipes.
+**PipeGeneric**
+	Abstract class for pipes and atmos machinery. All share common functions such as setting connected pipes.
 
-**ManifoldObject**	Example of atmos machinery. The class is used with the manifold game object for attaching different pipe layers together.
+**ManifoldObject**
+	Example of atmos machinery. The class is used with the manifold game object for attaching different pipe layers together.
 
-**PumpObject**	Another example of atmos machinery that moves gas between pipes. Class is used for all atmospheric pumps that run on the IAtmosLoop tick.
+**PumpObject**
+	Another example of atmos machinery that moves gas between pipes. Class is used for all atmospheric pumps that run on the IAtmosLoop tick.
 
-**IAtmosLoop**	Interface for initializing and running atmos machinery. Is run by the AtmosManager during every atmos tick. All machinery should implement this interface.
+**IAtmosLoop**
+	Interface for initializing and running atmos machinery. Is run by the AtmosManager during every atmos tick. All machinery should implement this interface.
 
 
 ## Dependencies
-1. **Tilemap**	The tilemap is used by the AtmosManager for getting instances of all tiles on the map and determining neighbors.
-2. **Interactions**	The interactions system is only used to enable/disable pumps and other atmos machinery.
+1. **Tilemap**
+	The tilemap is used by the AtmosManager for getting instances of all tiles on the map and determining neighbors.
+2. **Interactions**
+	The interactions system is only used to enable/disable pumps and other atmos machinery.
 
 ## Limitations
 * The current atmos system has overlap and duplicate code. Tiles and pipes are highly similar but contain duplicate code. All initialization and tick updates should be handled by the IAtmosLoop which is not the case yet.
