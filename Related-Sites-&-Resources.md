@@ -62,4 +62,10 @@ Patreon: https://www.patreon.com/ss3d
 
 Subscribestar: https://www.subscribestar.com/space-station-3d
 
-Crypto Address: "SpaceStation3D.crypto" which accepts BTC, ETH, LTC, & BCH.
+PayPal: https://www.paypal.me/SpaceStation3D
+
+Crypto: spacestation3d.crypto (accepts $BCH, $BTC, $ETH, & $LTC) but some wallets don't accept that format so specific addresses are below
+- BCH: qzu0hprd6gxlcpm57usmp77q68tnv9cnwuyx4k8uxu
+- BTC: bc1q4qw9528vgc6wm88tsqsehkd7rpahmv4zgrgge3
+- ETH: 0xE2e60a1a53dec4bFd7E77C3e1a96590bB74f0438
+- LTC: ltc1qjdchzy623egyuy00kvydeqg5zqdqsclf4zv09r
