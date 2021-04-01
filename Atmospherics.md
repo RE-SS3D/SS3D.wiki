@@ -20,15 +20,15 @@ where _**P**_, _**V**_ and _**T**_ are the pressure, volume and temperature; _**
 ## Gas simulation flow
 Each tile or pipe can have 5 different states:
 
-**_Active_**    	Tile is active; equalizes pressures, temperatures and mixes gasses
+**_Active_**:    	Tile is active; equalizes pressures, temperatures and mixes gasses
 
-**_Semiactive_**	No pressure equalization, but mixes gasses
+**_Semiactive_**:	No pressure equalization, but mixes gasses
 
-**_Inactive_**	Do nothing
+**_Inactive_**:	Do nothing
 
-**_Vacuum_**    	Drain other tiles
+**_Vacuum_**:    	Drain other tiles
 
-**_Blocked_**     Used for walls, skips calculation
+**_Blocked_**:     Used for walls, skips calculation
 
 
 ### Gas simulation is done in 3 steps:
