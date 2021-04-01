@@ -1,5 +1,5 @@
 # Atmospherics
-Atmospherics is the system that simulates gasses in the station. The majority of the station consists of an air mixture consisting of nitrogen and oxygen, but other gasses such as carbon dioxide (CO2) or plasma can be found as well.
+Atmospherics is the system that simulates gasses in the station. The majority of the station consists of an air mixture of nitrogen and oxygen, but other gasses such as carbon dioxide (CO2) or plasma can be found as well.
 
 
 ## Main features
