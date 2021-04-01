@@ -14,7 +14,7 @@ Pressure, volume, amounts of gas (moles) and temperature are all related to each
 
 **PV=nRT**
 
-where P, V and T are the pressure, volume and temperature; n is the amount of substance; and R is the ideal gas constant.
+where _**P**_, _**V**_ and _**T**_ are the pressure, volume and temperature; _**n**_ is the amount of substance; and _**R**_ is the ideal gas constant.
 
 
 ## Gas simulation flow
