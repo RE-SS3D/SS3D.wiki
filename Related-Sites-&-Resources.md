@@ -62,7 +62,7 @@ Patreon: https://www.patreon.com/ss3d
 
 Subscribestar: https://www.subscribestar.com/space-station-3d
 
-PayPal: https://www.paypal.me/SpaceStation3D
+PayPal: https://www.paypal.me/SpaceStation3D (you can also send directly to the email: ress3d.project@gmail.com)
 
 Crypto: spacestation3d.crypto (accepts $BCH, $BTC, $ETH, & $LTC) but some wallets don't accept that format so specific addresses are below
 - BCH: qzu0hprd6gxlcpm57usmp77q68tnv9cnwuyx4k8uxu
