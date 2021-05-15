@@ -1,4 +1,4 @@
-# Related Sites
+# Sites
 
 These are all of the places that are administrated as part of RE:SS3D.
 
@@ -54,7 +54,11 @@ Council members moderate the Discord, which is currently owned by Sunberry.
 
 ## (Unofficial (Official)) Reddit
 
-[Reddit](https://www.reddit.com/r/RESS3D/) or posting memes and other art or WIP stuff. Currently owned by Grimmie, and moderated by various council members.
+[Reddit](https://www.reddit.com/r/RESS3D/) for posting memes and other art or WIP stuff. Currently owned by Grimmie, and moderated by various council members.
+
+## Twitter
+
+https://twitter.com/SpaceStation3D for posting devblogs and occasional funnies.
 
 ## Donation Links
 
