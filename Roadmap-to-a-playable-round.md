@@ -1,13 +1,12 @@
 This is a temporary page as a guide for our plans to progress to a working game loop.
 
 Roadmap to a playable round of SS3D (Traitor Gamemode)
-*(bounty prices and priorities may change)*
 
 **Step 1 [Redesign]** v0.3.96
-- Document current systems (inventory, interactions, atmospherics) *$10/piece*
-- Design new systems (including their relations with all other systems) *$75*
+- Document current systems (inventory, interactions, atmospherics)
+- Design new systems (including their relations with all other systems)
 - Rework tilemap based on new design (should resolve our tilemap fixture state sync issue also) *$250*
-- Asset data managment *$50*
+- Asset data managment
 - Add end of round mechanics (can be set to a timer or triggered from command console in-game, & takes all players back to lobby)
 
 **Step 2 [Primary Systems]** v0.3.97
