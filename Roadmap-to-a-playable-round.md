@@ -14,7 +14,7 @@ Roadmap to a playable round of SS3D (Traitor Gamemode)
 - New clothing system
 - Add basic health system (brute/burn damage types, maybe blood)
 - Expand chemistry system (currently we just have a few food/drink recipes, but this system should be robust enough to handle all sort of chemical mixtures including in the players body and also know when to mix substances and when not too. Some things only mix at certain temps, some things mix in a beaker but wont mix in a food, some things only mix when metabolized, etc.)
-- Rework atmospheric system? (the tilemap rework in step 1 may break atmos and require it to be fixed/reworked)
+- Rework atmospheric system (the tilemap rework in step 1 may break atmos and require it to be fixed/reworked)
 
 **Step 3 [Secondary Systems]** v0.3.98
 - Expand construction system (proper construction/deconstruction/destruction for walls, windows, tables, & airlocks)
