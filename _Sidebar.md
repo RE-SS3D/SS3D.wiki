@@ -1,3 +1,3 @@
 - [SS3D Website](https://ss3d.space/)
 - [SS3D Google Drive](https://drive.google.com/drive/folders/16WCAVGAE_lPYF5l9avK2C0o045xNx0zI?usp=sharing)
-- [SS3D C# Style Guide] (https://github.com/RE-SS3D/SS3D/blob/master/Documents/C_SHARP.md)
+- [SS3D C# Style Guide](https://github.com/RE-SS3D/SS3D/blob/master/Documents/C_SHARP.md)
