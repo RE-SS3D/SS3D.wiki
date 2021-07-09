@@ -5,8 +5,8 @@ Roadmap to a playable round of SS3D (Traitor Gamemode)
 **Step 1 [Redesign]** v0.3.96
 - Document current systems (inventory, interactions, atmospherics)
 - Design new systems (including their relations with all other systems)
-- Rework tilemap based on new design (should resolve our tilemap fixture state sync issue also) *$250*
-- Asset data managment
+- Rework tilemap based on new design (should resolve our tilemap fixture state sync issue also)
+- Asset data management
 - Add end of round mechanics (can be set to a timer or triggered from command console in-game, & takes all players back to lobby)
 
 **Step 2 [Primary Systems]** v0.3.97
