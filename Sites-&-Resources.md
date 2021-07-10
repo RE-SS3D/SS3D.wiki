@@ -50,7 +50,7 @@ Council members can write to the GoogleDrive.
 [Our Discord server](https://discord.gg/94HwaZW) is the official method of communication for the RE:SS3D community and devs.
 This includes posting WIP content for criticism and discussion game designs. There are also many people willing to help in various genres of game development.
 
-Council members moderate the Discord, which is currently owned by Sunberry.
+Council members moderate the Discord, which is currently owned by CosmicCoincidence.
 
 ## (Unofficial (Official)) Reddit
 
