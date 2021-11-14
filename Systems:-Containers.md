@@ -37,6 +37,6 @@ Clothing is handled in **ClothingContainers** by attaching containers to the pla
 
 All UI related code is in the Inventory.UI namespace. You don't want to look at it, trust me.
 
-#Develloper guide
+# Developer guide
 
 
