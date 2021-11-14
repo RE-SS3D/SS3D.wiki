@@ -1,3 +1,5 @@
+# Introduction
+
 Containers handle everything related to storing items. This goes for anything from a locker to the player's hands. They keep track of the items stored inside them, are networked and implement observer tracking.
 
 The raw data for containers is stored in the **Container** class. This is a normal class and not a MonoBehaviour, so it can be treated abstracted from the game engine. To actually assign a container to a specific GameObject, an **AttachedContainer** can be used. It is the glue between container data and the in-game representation.
