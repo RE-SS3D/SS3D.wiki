@@ -4,6 +4,15 @@ Containers handle everything related to storing items. This goes for anything fr
 
 # Structure Description
 
+### The ContainerDescriptor class
+
+The containerDescriptor contains every relevant container parameter. It’s the base of every container in the game. 
+This script has a custom editor that allows contributors to build a container in a coherent manner. The ContainerDescriptor also contains references towards other relevant container related scripts, such as ContainerUI or ContainerSync. 
+With the containerDescriptor, Contributors don't have to interact with more than one script when adding a container to a gameObject.
+
+The containerDescriptor, when added, also adds relevant container related scripts to define the container properly. 
+
+
 ### The container class
 
 The raw data for containers is stored in the **Container** class. This is a normal class and not a MonoBehaviour, so it can be treated abstracted from the game engine. 
