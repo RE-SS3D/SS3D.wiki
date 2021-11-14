@@ -2,9 +2,17 @@
 
 Containers handle everything related to storing items. This goes for anything from a locker to the player's hands. They keep track of the items stored inside them, are networked and implement observer tracking.
 
+# Structure Description
 
+### The container class
 
-The raw data for containers is stored in the **Container** class. This is a normal class and not a MonoBehaviour, so it can be treated abstracted from the game engine. To actually assign a container to a specific GameObject, an **AttachedContainer** is used. It is the glue between container data and the in-game representation.
+The raw data for containers is stored in the **Container** class. This is a normal class and not a MonoBehaviour, so it can be treated abstracted from the game engine. 
+
+### The attachedContainer class
+
+To actually assign a container to a specific GameObject, an **AttachedContainer** is used. It is the glue between container data and the in-game representation.
+
+### Networking
 
 Networking is implemented in the **ContainerSync** class. It is responsible for synchronizing container changes by listening to change callbacks in containers. It keeps an internal list of attached containers on the GameObject and its children. Any addition or removal of containers must be the same on the server and client, to prevent index mismatch. When changes occur it sends the container id and the change data, which is then processed in the client ContainerSync.
 
@@ -12,10 +20,10 @@ Networking is implemented in the **ContainerSync** class. It is responsible for 
 
 As you can see in this diagram, changes are only synchronized from server to client. To allow the client to interact with containers, there are commands implemented in the **Inventory** class. It is essential that the server parts of that class ensure all actions are valid, as missing any checks could allow cheats to modify things that wouldn't be possible in normal gameplay.
 
-## Clothing
+### Clothing containers
 
 Clothing is handled in **ClothingContainers** by attaching containers to the player for the appropriate slots. The containers also get filters, so only the correct clothing items can be equipped. For now, suit storage is also simply added to the player. In the future, it should be a container on the suit.
 
-## UI
+## container user interface
 
 All UI related code is in the Inventory.UI namespace. You don't want to look at it, trust me.
