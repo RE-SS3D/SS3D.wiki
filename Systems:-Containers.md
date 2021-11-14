@@ -24,6 +24,6 @@ As you can see in this diagram, changes are only synchronized from server to cli
 
 Clothing is handled in **ClothingContainers** by attaching containers to the player for the appropriate slots. The containers also get filters, so only the correct clothing items can be equipped. For now, suit storage is also simply added to the player. In the future, it should be a container on the suit.
 
-## container user interface
+### container user interface
 
 All UI related code is in the Inventory.UI namespace. You don't want to look at it, trust me.
