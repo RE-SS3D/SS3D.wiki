@@ -39,4 +39,15 @@ All UI related code is in the Inventory.UI namespace. You don't want to look at 
 
 # Developer guide
 
+## adding a container to a game object
+
+To add a container to a game object, you simply need to add the containerDescriptor script to the said game object.
+A custom editor will then help you to correctly set parameters and behavior of the container.
+
+## Choosing the container type
+
+## Choosing custom position in the container
+
+## Filtering/Allowing only certain types of items
+
 
