@@ -1,6 +1,6 @@
-
-# Milestones 
+# Overview
 Milestones are big marks of development on the project, a goal we define and have to find the best way to achieve.
+
 ## Lobby
 Simple lobby system where a player can join, leave and rejoin a server with their ckey and server IP, and structuration of the project.
 
