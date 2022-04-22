@@ -8,4 +8,5 @@ They are listed here, in order
 * Port Tilemaps System
 * Simple Character Controlling
 * Port Interaction System
+* Port Inventory System
 * Clothing
