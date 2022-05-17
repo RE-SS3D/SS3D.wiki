@@ -15,9 +15,9 @@ Current owners:
 - Probably Not
 
 Other current members:
-- BroodjeKipcorn
 - Seteron
-- Alainx277
+- Nath
+- Nsarrazin
 
 ## Trello
 
