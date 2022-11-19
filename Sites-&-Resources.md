@@ -64,6 +64,4 @@ https://twitter.com/SpaceStation3D for posting devblogs and occasional funnies.
 
 Patreon: https://www.patreon.com/ss3d
 
-Subscribestar: https://www.subscribestar.com/space-station-3d
-
 PayPal: https://www.paypal.me/SpaceStation3D (you can also send directly to the email: ress3d.project@gmail.com)
