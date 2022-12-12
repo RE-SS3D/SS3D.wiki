@@ -6,3 +6,5 @@ The purpose of this wiki is for place for documentation of the project, includin
 Our project is based on a few project leads, called CentCom members (in reference of the fictional organization CentCom from SS13, that owns and manages the station).
 
 ***
+
+You can find the official documentation in our [Gitbook](https://ss3d.gitbook.io/).
