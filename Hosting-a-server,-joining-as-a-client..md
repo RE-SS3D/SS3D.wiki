@@ -20,7 +20,7 @@ The server is launched and you can join with a client now.
 
 Start by hosting a server. Then, open a command prompt, move to the "Builds" folder and type (assuming your server is on the same machine as your client) : 
 
-start SS3D.exe -ip=localhost -ckey=clientUserName -skipintro
+`start SS3D.exe -ip=localhost -ckey=clientUserName -skipintro`
 
 This will launch the client and connect you to the local server. Replace "clientUserName" by any username you want.
 
