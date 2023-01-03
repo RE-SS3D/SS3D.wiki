@@ -32,8 +32,20 @@ This will launch the client and connect you to the local server. Replace "client
 
 
 
-
 # Joining the host inside of the editor.
+
+First, start by hosting a server, outside of the editor or in another editor instance.
+
+In the Unity editor, find the scene called Startup. 
+
+<img src="https://user-images.githubusercontent.com/14344825/210408129-5037ea9b-4c02-493d-b679-e8faa23973fa.png" width="300">
+
+In the scene, you should find a gameObject called "Application State Manager".
+Untick the "Testing Server In Editor" checkbox.
+
+<img src="https://user-images.githubusercontent.com/14344825/210408581-d5a64308-26f5-4119-9be9-d9519d2e20d7.png" width="400">
+
+Simply press "the Play button of the Unity editor and you should join the host.
 
  
 # TroubleShooting
