@@ -38,4 +38,9 @@ This will launch the client and connect you to the local server. Replace "client
  
 # TroubleShooting
 
-## Nothing appearing on the server 
+### Nothing appearing on the server page when hosting
+
+Check the host username in the command 
+`start SS3D.exe -host -ckey=hostUsername -skipintro`
+
+It must exactly correspond to whatever username is present in the "permissions.txt" file, in the "Config" folder in the "Builds" folder.
