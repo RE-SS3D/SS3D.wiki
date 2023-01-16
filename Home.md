@@ -53,6 +53,8 @@ The Trello team consists of all of the members of the council. In addition, some
 
 GoogleDrive is used as a dropbox for submitted assets, which are then reviewed and prepared for use prior to being moved into the GitHub project. In addition, the council uses the GoogleDrive for hosting other things like artwork and documents.
 
+All assets saved here fall under our art license ([CC BY-NC-SA 4.0](https://github.com/RE-SS3D/SS3D/blob/develop/Documents/LICENSE-ASSETS.md)).
+
 ### [YouTube](https://www.youtube.com/@spacestation3d)
 
 For posting development tutorials, tests, new content, art, etc..
