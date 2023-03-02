@@ -1,6 +1,6 @@
-# Welcome to the RE:SS3D repository!
+# Welcome to the SS3D repository!
 
-RE:SS3D is an open source project aiming to recreate the cult classic SS13 on the Unity game engine, whilst following the vision of the original SS3D by *Beep, before it faded away in obscurity after he disappeared.
+SS3D is an open source project aiming to recreate the cult classic SS13 on the Unity game engine, whilst following the vision of *beep's SS3D demo, before it faded away in obscurity after he disappeared.
 
 ## SS3D Sites
 
@@ -30,7 +30,7 @@ The domain name is currently owned and paid for by Grimmie (Judge Honkette on Di
 
 ### [Discord](https://discord.gg/94HwaZW) 
 
-Discord is the official method of communication for the RE:SS3D community and devs. This includes posting WIP content for criticism and discussing game designs. There are also many people willing to help in various genres of game development.
+Discord is the official method of communication for the SS3D community and devs. This includes posting WIP content for criticism and discussing game designs. There are also many people willing to help in various genres of game development.
 
 CentCom members and mods moderate the Discord, which is currently owned by CosmicCoincidence.
 
