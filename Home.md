@@ -1,10 +1,10 @@
 # Welcome to the SS3D repository!
 
-SS3D is an open source project aiming to recreate the cult classic SS13 on the Unity game engine, whilst following the vision of *beep's SS3D demo, before it faded away in obscurity after he disappeared.
+SS3D is an open source project aiming to recreate the cult classic [Space Station 13](https://spacestation13.com/) using the Unity game engine, whilst following the vision of *beep's SS3D demo before it faded away into obscurity after he vanished.
 
 ## SS3D Sites
 
-These are all of the sites we use for SS3D.
+These are all of the sites we use for Space Station 3D.
 
 ### [GitBook](https://ss3d.gitbook.io/home)
 
@@ -16,6 +16,7 @@ This GitHub organization currently hosts 3 repositories:
 - SS3D - is our main repo which is the repo for the game itself as well as the implementation board (for technical tasks) and this wiki.
 - CentCom - is the repo for our central communications server, which manages user registration, authentication, and character storage, similar to what Byond is to SS13.
 - Website - is what it sounds like, it's the repo for our website, which hosts our monthly devblog as well as various information and contribution guides.
+- Art - the repository for all of our art assets. This is helpful because we store the source files for the assets here, making them easier to edit in the future.
 
 Current organization owners:
 - CosmicCoincidence
@@ -26,7 +27,7 @@ Current organization owners:
 
 Developed on our "Website" GitHub repo.
 
-The domain name is currently owned and paid for by Grimmie (Judge Honkette on Discord).
+The domain name is currently owned and paid for by Grimmie ("Judge" on our Discord).
 
 ### [Discord](https://discord.gg/94HwaZW) 
 
@@ -45,7 +46,6 @@ Trello contains all our art and a few other boards. They are:
 - 2D - for 2d graphic and texture tasks.
 - VFX - tasks for visual effects like shaders.
 - SFX - tasks for sound effects or music.
-- Design - for system designs.
 
 The Trello team consists of all of the members of the council. In addition, some more trusted contributed have write access on some boards (e.g. Konstantin3001 has access to the 2D board).
 
